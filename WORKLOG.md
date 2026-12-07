@@ -69,3 +69,72 @@ Problems we noticed:
 Problem we hit: the first run gave an average path length of 40, because igraph
 used the edge weights as distances. We switched to plain hop counts for that one
 measure.
+
+## Step 3: Answering the research questions (`R/03_analysis.R`)
+
+We moved the graph-building code and the disparity filter into `R/functions.R`,
+because this script needs them too (for the entry/senior networks and the alpha
+check).
+
+**RQ1, central skills.** Degree, strength and eigenvector centrality are all
+strongly correlated with how many postings list a skill (Spearman 0.87, 0.90 and
+0.84). So by themselves they mostly measure popularity. Betweenness is much less
+tied to popularity (0.46). C++ is 6th by postings but 3rd by betweenness, while
+SQL is 5th by postings but only 0.02 betweenness. Some small skills also rank
+high on betweenness, like "databases" (58th by postings, 8th by betweenness) and
+DNS.
+
+**RQ2, communities.** Louvain on the backbone found 5 communities, modularity
+0.199. We named them after reading their member lists: Web & .NET, Backend/cloud/
+data, Systems & embedded, Dev tools/Java/mobile, and a small Patent/IP
+engineering group. To compare with job roles, we gave each posting the community
+most of its skills belong to. NMI against the role labels is 0.15 over all
+postings and 0.38 if we only use postings with a specific role in the title.
+Backend (91%), embedded (91%), DevOps/cloud (83%) and frontend (80%) postings
+mostly fall in "their" community. Full-stack is split between backend (64%) and
+web (33%), as you would expect.
+
+**RQ3, bridges.** Python, Java, C++, JavaScript, AWS and C# have the highest
+betweenness, and each connects to all 5 communities (participation coefficient
+around 0.63 to 0.70).
+
+**RQ4, entry vs senior.** We capped each company at 10 postings per level
+(920 entry, 5,365 senior left) and compared the entry network against 100 random
+senior samples of the same size. The structure is almost the same (density 0.168
+vs 0.176). The strength ranking of skills differs more between entry and senior
+(Spearman 0.75) than between two senior samples (0.85), so the difference is real
+and not just sampling noise. Senior postings ask significantly more for AWS,
+TypeScript, React, Node.js, Terraform and Redis. Entry postings ask more for C++
+and operating systems.
+
+**Robustness.** With alpha = 0.01 and 0.10 the backbone has 3,794 and 10,010
+edges, but modularity stays around 0.20, there are 5 or 6 communities, and 9 of
+the top 10 betweenness skills are the same. Louvain gives slightly different
+communities each run, so we ran it 20 more times: mean NMI with our main partition
+is 0.80.
+
+Problems we hit:
+
+- **One recruiter made its own community.** IP Recruiter Group posted 93 entry
+  postings with nearly the same patent-law skill list. These skills form the
+  whole "Patent/IP" community and show up as "entry skills". Capping at 10
+  postings per company shrank this but did not remove it completely, since the
+  patent skills are still significant, but only at about 1% of entry postings.
+- **A Canonical (Ubuntu) block.** Many Canonical postings list LXD, Juju, MAAS
+  and similar tools, which pulls them into the Systems community. This is the
+  same single-employer problem on a smaller scale.
+- **Generic job titles.** 73% of postings have a generic title, which is why NMI
+  over all postings is low. We report NMI on specific-role postings as well.
+- **Size difference between levels.** A bigger group of postings makes a denser
+  network just by itself, so we compared entry against size-matched senior
+  samples.
+- `prop.test` warned about small counts for rare skills. We kept the test (those
+  skills are not significant anyway) and corrected the p-values for multiple
+  testing with Benjamini-Hochberg.
+
+## Step 4: Figures (`R/04_figures.R`) and `run_all.R`
+
+Five figures: the backbone network coloured by community, popularity vs
+betweenness, the degree distribution, roles vs communities, and the entry vs
+senior gaps. `run_all.R` runs all four scripts in order. We ran it twice and got
+the same numbers both times.

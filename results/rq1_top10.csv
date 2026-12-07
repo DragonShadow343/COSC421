@@ -1,0 +1,11 @@
+rank,postings,degree,strength,betweenness,eigenvector
+1,python,python,python,python,java
+2,java,java,java,java,python
+3,aws,javascript,aws,c++,aws
+4,javascript,aws,javascript,javascript,javascript
+5,sql,git,sql,aws,sql
+6,c++,sql,kubernetes,c#,kubernetes
+7,react,rest api,git,linux,react
+8,git,react,react,databases,docker
+9,c#,c++,docker,react,html
+10,kubernetes,docker,rest api,c,git

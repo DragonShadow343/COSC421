@@ -12,30 +12,16 @@
 # Run from the repository root:  Rscript R/02_network.R
 
 library(data.table)
-library(Matrix)
-suppressPackageStartupMessages(library(igraph))
 
-# The disparity filter, shared by this script and 03_analysis.R
-source("R/disparity_filter.R")
+# build_skill_graph() and disparity_backbone() live in functions.R,
+# because 03_analysis.R uses them too
+source("R/functions.R")
 
 skills <- fread("data/clean/posting_skills.csv")
 
 # ---- 1. Bipartite network -> skill-skill projection ----
-# B is a posting x skill matrix with a 1 where the posting lists the skill.
-# t(B) %*% B gives, for every pair of skills, how many postings list both.
-build_skill_graph <- function(pairs) {
-  post_f  <- factor(pairs$id)
-  skill_f <- factor(pairs$skill)
-  B <- sparseMatrix(i = as.integer(post_f), j = as.integer(skill_f), x = 1,
-                    dimnames = list(levels(post_f), levels(skill_f)))
-  co <- t(B) %*% B
-  freq <- diag(co)          # diagonal = number of postings per skill
-  diag(co) <- 0             # no self loops
-  g <- graph_from_adjacency_matrix(co, mode = "undirected", weighted = TRUE)
-  V(g)$postings <- freq[V(g)$name]
-  g
-}
-
+# Each posting links to its skills (bipartite). Projecting onto skills links
+# two skills when they appear in the same posting, weight = number of postings.
 g_full <- build_skill_graph(skills)
 
 # ---- 2. Backbone ----

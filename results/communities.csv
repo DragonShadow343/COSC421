@@ -1,0 +1,519 @@
+skill,community,strength,label
+.net,1,8748,Web & .NET
+.net framework,1,996,Web & .NET
+3d graphics,2,581,Patent / IP engineering
+a/b testing,3,152,"Backend, cloud & data"
+acceptance testing,1,390,Web & .NET
+ada,4,112,Systems & embedded
+ai/ml,3,165,"Backend, cloud & data"
+airflow,3,171,"Backend, cloud & data"
+ajax,1,637,Web & .NET
+alerting,3,342,"Backend, cloud & data"
+algorithm development,4,73,Systems & embedded
+algorithms,3,2595,"Backend, cloud & data"
+amt,4,113,Systems & embedded
+analytics,3,420,"Backend, cloud & data"
+android,5,1357,"Dev tools, Java & mobile"
+android development,1,76,Web & .NET
+android studio,5,462,"Dev tools, Java & mobile"
+angular,1,14561,Web & .NET
+ansible,3,1727,"Backend, cloud & data"
+apache,4,701,Systems & embedded
+api design,3,758,"Backend, cloud & data"
+api development,3,528,"Backend, cloud & data"
+api gateway,3,578,"Backend, cloud & data"
+api testing,5,70,"Dev tools, Java & mobile"
+apis,3,2225,"Backend, cloud & data"
+appium,5,336,"Dev tools, Java & mobile"
+application development,1,74,Web & .NET
+architecture,3,391,"Backend, cloud & data"
+arm,4,319,Systems & embedded
+artifactory,3,459,"Backend, cloud & data"
+artificial intelligence,2,2997,Patent / IP engineering
+asp.net,1,2416,Web & .NET
+asp.net mvc,1,366,Web & .NET
+asynchronous programming,1,175,Web & .NET
+atlassian,5,143,"Dev tools, Java & mobile"
+aurora,3,354,"Backend, cloud & data"
+authentication,1,127,Web & .NET
+automated testing,5,1559,"Dev tools, Java & mobile"
+automation,4,937,Systems & embedded
+automation testing,1,128,Web & .NET
+autosar,4,95,Systems & embedded
+aws,3,32987,"Backend, cloud & data"
+azure,3,15169,"Backend, cloud & data"
+azure devops,1,1762,Web & .NET
+azure functions,1,146,Web & .NET
+azure sql,1,253,Web & .NET
+backend development,1,874,Web & .NET
+bamboo,5,1369,"Dev tools, Java & mobile"
+baseboard management controllers,4,57,Systems & embedded
+bash,3,2403,"Backend, cloud & data"
+bdd,1,623,Web & .NET
+big data,3,1144,"Backend, cloud & data"
+bitbucket,5,2154,"Dev tools, Java & mobile"
+blazor,1,279,Web & .NET
+blockchain,2,635,Patent / IP engineering
+bluetooth,4,134,Systems & embedded
+bootloaders,4,271,Systems & embedded
+bootstrap,1,999,Web & .NET
+build processes,1,149,Web & .NET
+business analysis,3,150,"Backend, cloud & data"
+c,4,8172,Systems & embedded
+c#,1,17050,Web & .NET
+c++,4,16908,Systems & embedded
+caching,3,131,"Backend, cloud & data"
+can,4,408,Systems & embedded
+cassandra,5,1765,"Dev tools, Java & mobile"
+celery,3,192,"Backend, cloud & data"
+ceph,4,744,Systems & embedded
+change management,1,73,Web & .NET
+chef,3,613,"Backend, cloud & data"
+ci/cd,5,14512,"Dev tools, Java & mobile"
+circleci,3,309,"Backend, cloud & data"
+clean code,1,80,Web & .NET
+cloud architecture,3,182,"Backend, cloud & data"
+cloud computing,3,9312,"Backend, cloud & data"
+cloud hosting,4,323,Systems & embedded
+cloud infrastructure,3,258,"Backend, cloud & data"
+cloud platforms,3,638,"Backend, cloud & data"
+cloud services,2,1240,Patent / IP engineering
+cloud technologies,3,521,"Backend, cloud & data"
+cloudbased solutions,3,223,"Backend, cloud & data"
+cloudformation,3,675,"Backend, cloud & data"
+cloudnative development,4,343,Systems & embedded
+cloudwatch,3,157,"Backend, cloud & data"
+cmake,4,103,Systems & embedded
+code review,1,2094,Web & .NET
+coding standards,1,353,Web & .NET
+communication protocols,4,79,Systems & embedded
+compliance,1,272,Web & .NET
+computer architecture,2,390,Patent / IP engineering
+computer networking,2,287,Patent / IP engineering
+computer vision,4,392,Systems & embedded
+concurrency,3,301,"Backend, cloud & data"
+configuration management,4,381,Systems & embedded
+confluence,5,5006,"Dev tools, Java & mobile"
+container orchestration,3,263,"Backend, cloud & data"
+container orchestration services,3,186,"Backend, cloud & data"
+containers,4,2637,Systems & embedded
+control systems,4,68,Systems & embedded
+controls,3,220,"Backend, cloud & data"
+corosync/pacemaker,4,34,Systems & embedded
+cryptography,2,660,Patent / IP engineering
+css,1,16238,Web & .NET
+cucumber,5,250,"Dev tools, Java & mobile"
+cuda,4,197,Systems & embedded
+cybersecurity,4,527,Systems & embedded
+cypress,1,610,Web & .NET
+data acquisition,4,97,Systems & embedded
+data analysis,3,1515,"Backend, cloud & data"
+data analytics,3,990,"Backend, cloud & data"
+data engineering,3,397,"Backend, cloud & data"
+data integration,3,186,"Backend, cloud & data"
+data management,3,144,"Backend, cloud & data"
+data mining,3,121,"Backend, cloud & data"
+data modeling,3,466,"Backend, cloud & data"
+data pipelines,3,352,"Backend, cloud & data"
+data processing,3,162,"Backend, cloud & data"
+data science,3,1209,"Backend, cloud & data"
+data security,3,355,"Backend, cloud & data"
+data storage,3,64,"Backend, cloud & data"
+data structures,3,2833,"Backend, cloud & data"
+data visualization,3,524,"Backend, cloud & data"
+data warehousing,3,272,"Backend, cloud & data"
+database design,3,343,"Backend, cloud & data"
+database management,1,69,Web & .NET
+databases,2,2378,Patent / IP engineering
+databricks,3,298,"Backend, cloud & data"
+datadog,3,524,"Backend, cloud & data"
+db2,5,161,"Dev tools, Java & mobile"
+debian,4,1007,Systems & embedded
+debian packaging,4,310,Systems & embedded
+debuggers,4,67,Systems & embedded
+debugging,4,2080,Systems & embedded
+deep learning,4,198,Systems & embedded
+dependency injection,1,138,Web & .NET
+deployment,4,284,Systems & embedded
+design patterns,1,2592,Web & .NET
+device drivers,4,109,Systems & embedded
+devops,3,8778,"Backend, cloud & data"
+devsecops,5,703,"Dev tools, Java & mobile"
+dhcp,4,1040,Systems & embedded
+digital signal processing,4,79,Systems & embedded
+distributed computing,3,88,"Backend, cloud & data"
+distributed systems,3,3561,"Backend, cloud & data"
+django,1,1181,Web & .NET
+dns,4,784,Systems & embedded
+docker,3,19968,"Backend, cloud & data"
+domain driven design,3,129,"Backend, cloud & data"
+doors,4,223,Systems & embedded
+dsp,4,81,Systems & embedded
+dynamodb,3,1099,"Backend, cloud & data"
+ec2,3,771,"Backend, cloud & data"
+eclipse,5,402,"Dev tools, Java & mobile"
+ecs,3,548,"Backend, cloud & data"
+eks,3,264,"Backend, cloud & data"
+elasticsearch,3,1715,"Backend, cloud & data"
+electronics,2,71,Patent / IP engineering
+elm,1,352,Web & .NET
+embedded linux,4,212,Systems & embedded
+embedded software,4,233,Systems & embedded
+embedded software development,4,216,Systems & embedded
+embedded systems,4,1086,Systems & embedded
+ember,1,395,Web & .NET
+endtoend testing,1,172,Web & .NET
+enterprise applications,2,360,Patent / IP engineering
+entity framework,1,1085,Web & .NET
+erp,1,86,Web & .NET
+espresso,5,322,"Dev tools, Java & mobile"
+ethernet,4,318,Systems & embedded
+etl,3,405,"Backend, cloud & data"
+eventdriven architecture,3,167,"Backend, cloud & data"
+express,1,279,Web & .NET
+fastapi,3,163,"Backend, cloud & data"
+figma,1,174,Web & .NET
+fintech,1,181,Web & .NET
+firebase,5,492,"Dev tools, Java & mobile"
+firmware,4,600,Systems & embedded
+flask,1,593,Web & .NET
+flink,3,161,"Backend, cloud & data"
+flutter,1,103,Web & .NET
+fpga,4,196,Systems & embedded
+freertos,4,106,Systems & embedded
+frontend,1,65,Web & .NET
+frontend development,1,1172,Web & .NET
+full stack systems,3,522,"Backend, cloud & data"
+fullstack development,3,1985,"Backend, cloud & data"
+functional programming,3,381,"Backend, cloud & data"
+functional testing,1,437,Web & .NET
+gcp,3,9260,"Backend, cloud & data"
+gdb,4,669,Systems & embedded
+generative ai,3,159,"Backend, cloud & data"
+git,5,21791,"Dev tools, Java & mobile"
+github,5,3035,"Dev tools, Java & mobile"
+github actions,1,665,Web & .NET
+gitlab,5,1604,"Dev tools, Java & mobile"
+go,3,15119,"Backend, cloud & data"
+gradle,5,966,"Dev tools, Java & mobile"
+grafana,3,446,"Backend, cloud & data"
+graphics,4,912,Systems & embedded
+graphql,1,1645,Web & .NET
+grid computing,2,447,Patent / IP engineering
+groovy,3,174,"Backend, cloud & data"
+grpc,3,776,"Backend, cloud & data"
+gwt,5,403,"Dev tools, Java & mobile"
+hadoop,3,630,"Backend, cloud & data"
+hardware,4,207,Systems & embedded
+helm,3,141,"Backend, cloud & data"
+hibernate,5,814,"Dev tools, Java & mobile"
+hipaa,1,273,Web & .NET
+hive,3,157,"Backend, cloud & data"
+html,1,17887,Web & .NET
+http,1,452,Web & .NET
+i2c,4,562,Systems & embedded
+iam,3,431,"Backend, cloud & data"
+iec 62304,4,95,Systems & embedded
+iis,1,187,Web & .NET
+image processing,4,160,Systems & embedded
+infrastructure,4,410,Systems & embedded
+infrastructure as code,3,309,"Backend, cloud & data"
+integration,4,270,Systems & embedded
+integration testing,1,2425,Web & .NET
+ios,5,717,"Dev tools, Java & mobile"
+iot,4,1022,Systems & embedded
+ipmi,4,113,Systems & embedded
+iso 26262,4,89,Systems & embedded
+istio,3,204,"Backend, cloud & data"
+j2ee,1,327,Web & .NET
+java,3,35432,"Backend, cloud & data"
+javascript,1,31156,Web & .NET
+javascript frameworks,1,120,Web & .NET
+javascript/typescript,1,167,Web & .NET
+jenkins,5,8070,"Dev tools, Java & mobile"
+jest,1,723,Web & .NET
+jira,5,9864,"Dev tools, Java & mobile"
+jmeter,5,196,"Dev tools, Java & mobile"
+jquery,1,1670,Web & .NET
+json,1,2751,Web & .NET
+jsp,5,178,"Dev tools, Java & mobile"
+juju,4,619,Systems & embedded
+junit,5,1526,"Dev tools, Java & mobile"
+kafka,3,4412,"Backend, cloud & data"
+kernel,4,844,Systems & embedded
+kotlin,5,2064,"Dev tools, Java & mobile"
+kubernetes,3,21799,"Backend, cloud & data"
+kvm,4,535,Systems & embedded
+labview,4,143,Systems & embedded
+lambda,3,2001,"Backend, cloud & data"
+laravel,1,335,Web & .NET
+launchpad,4,251,Systems & embedded
+less,1,216,Web & .NET
+linq,1,190,Web & .NET
+linux,4,14362,Systems & embedded
+load testing,1,193,Web & .NET
+localization,1,173,Web & .NET
+lxc,4,41,Systems & embedded
+lxd,4,803,Systems & embedded
+maas,4,601,Systems & embedded
+machine learning,3,5143,"Backend, cloud & data"
+macos,4,206,Systems & embedded
+maintainability,1,84,Web & .NET
+manual testing,5,87,"Dev tools, Java & mobile"
+mathematics,2,156,Patent / IP engineering
+matlab,4,558,Systems & embedded
+maven,5,1397,"Dev tools, Java & mobile"
+mechanical engineering,4,63,Systems & embedded
+memory management,1,240,Web & .NET
+metrics,3,76,"Backend, cloud & data"
+microcontrollers,4,234,Systems & embedded
+microservices,3,12273,"Backend, cloud & data"
+microsoft project,4,70,Systems & embedded
+microsoft visual studio,1,127,Web & .NET
+middleware,4,68,Systems & embedded
+mikroorm,1,243,Web & .NET
+mobile applications,2,306,Patent / IP engineering
+mobile development,1,474,Web & .NET
+mockito,5,215,"Dev tools, Java & mobile"
+mongodb,4,4498,Systems & embedded
+monitoring,3,539,"Backend, cloud & data"
+mqtt,4,94,Systems & embedded
+multithreading,4,650,Systems & embedded
+mvc,1,1424,Web & .NET
+mvvm,1,140,Web & .NET
+mysql,4,4201,Systems & embedded
+natural language processing,3,422,"Backend, cloud & data"
+network protocols,2,698,Patent / IP engineering
+network security,2,1006,Patent / IP engineering
+networking,4,2991,Systems & embedded
+new relic,3,168,"Backend, cloud & data"
+next.js,1,571,Web & .NET
+nginx,3,274,"Backend, cloud & data"
+node.js,1,13148,Web & .NET
+nosql,3,7253,"Backend, cloud & data"
+npm,1,376,Web & .NET
+ntp,4,214,Systems & embedded
+numpy,3,92,"Backend, cloud & data"
+nunit,1,350,Web & .NET
+oauth,1,540,Web & .NET
+object-oriented design,1,1319,Web & .NET
+object-oriented programming,4,3876,Systems & embedded
+objectivec,5,169,"Dev tools, Java & mobile"
+objectoriented analysis,1,241,Web & .NET
+observability,3,182,"Backend, cloud & data"
+oci,4,484,Systems & embedded
+open source,2,1466,Patent / IP engineering
+open source frameworks,3,3434,"Backend, cloud & data"
+open source rdbms,3,216,"Backend, cloud & data"
+opengl,4,146,Systems & embedded
+opensearch,3,196,"Backend, cloud & data"
+openshift,3,294,"Backend, cloud & data"
+openstack,4,1736,Systems & embedded
+operating systems,2,1399,Patent / IP engineering
+optimization,4,91,Systems & embedded
+oracle,5,2678,"Dev tools, Java & mobile"
+orm,1,185,Web & .NET
+orms,1,187,Web & .NET
+oscilloscopes,4,122,Systems & embedded
+owasp,1,208,Web & .NET
+paas,3,107,"Backend, cloud & data"
+pair programming,1,300,Web & .NET
+pandas,3,113,"Backend, cloud & data"
+patent agent,2,109,Patent / IP engineering
+patent attorney,2,168,Patent / IP engineering
+patent drafting,2,92,Patent / IP engineering
+patent law,2,190,Patent / IP engineering
+patent opinions,2,85,Patent / IP engineering
+patent prosecution,2,245,Patent / IP engineering
+performance,1,475,Web & .NET
+performance optimization,1,333,Web & .NET
+performance testing,1,742,Web & .NET
+performance tuning,1,162,Web & .NET
+perl,3,688,"Backend, cloud & data"
+php,1,1756,Web & .NET
+physics,2,236,Patent / IP engineering
+pl/sql,3,121,"Backend, cloud & data"
+playwright,1,125,Web & .NET
+postgresql,4,9663,Systems & embedded
+postman,5,325,"Dev tools, Java & mobile"
+power bi,1,159,Web & .NET
+powershell,3,1047,"Backend, cloud & data"
+prometheus,3,325,"Backend, cloud & data"
+protocols,4,189,Systems & embedded
+prototyping,4,64,Systems & embedded
+ptab,2,51,Patent / IP engineering
+puppet,3,499,"Backend, cloud & data"
+pxe,4,477,Systems & embedded
+python,3,37487,"Backend, cloud & data"
+pytorch,4,236,Systems & embedded
+qt,4,189,Systems & embedded
+quality assurance,4,457,Systems & embedded
+r,3,255,"Backend, cloud & data"
+rabbitmq,3,899,"Backend, cloud & data"
+rdbs,5,291,"Dev tools, Java & mobile"
+rds,3,394,"Backend, cloud & data"
+react,1,20877,Web & .NET
+react native,1,534,Web & .NET
+realtime systems,4,132,Systems & embedded
+redfish,4,113,Systems & embedded
+redis,3,2570,"Backend, cloud & data"
+redshift,3,227,"Backend, cloud & data"
+redux,1,671,Web & .NET
+refactoring,3,184,"Backend, cloud & data"
+regression testing,1,266,Web & .NET
+relational databases,3,3185,"Backend, cloud & data"
+reliability,1,468,Web & .NET
+reporting,3,56,"Backend, cloud & data"
+requirements analysis,4,138,Systems & embedded
+requirements gathering,4,188,Systems & embedded
+requirements management,4,58,Systems & embedded
+responsive design,1,141,Web & .NET
+rest api,1,18378,Web & .NET
+risk management,3,82,"Backend, cloud & data"
+robotics,4,472,Systems & embedded
+root cause analysis,1,198,Web & .NET
+rpm,4,671,Systems & embedded
+rtos,4,706,Systems & embedded
+ruby,3,1578,"Backend, cloud & data"
+ruby on rails,1,916,Web & .NET
+rust,3,1221,"Backend, cloud & data"
+s3,3,1983,"Backend, cloud & data"
+saas,3,654,"Backend, cloud & data"
+safe,5,189,"Dev tools, Java & mobile"
+salesforce,1,198,Web & .NET
+saml,1,250,Web & .NET
+sap,2,50,Patent / IP engineering
+sass,1,516,Web & .NET
+scala,3,2846,"Backend, cloud & data"
+scalability,1,1350,Web & .NET
+scalable systems,3,82,"Backend, cloud & data"
+scripting,4,232,Systems & embedded
+scripting languages,4,179,Systems & embedded
+sdlc,5,3347,"Dev tools, Java & mobile"
+security,1,1826,Web & .NET
+security testing,1,225,Web & .NET
+selenium,5,1167,"Dev tools, Java & mobile"
+sensors,4,75,Systems & embedded
+server,4,119,Systems & embedded
+serverless,3,270,"Backend, cloud & data"
+servicenow,1,159,Web & .NET
+sharepoint,1,151,Web & .NET
+signal processing,4,96,Systems & embedded
+simulation,4,137,Systems & embedded
+simulink,4,181,Systems & embedded
+site reliability engineering,3,291,"Backend, cloud & data"
+slack,5,779,"Dev tools, Java & mobile"
+snapcraft,4,247,Systems & embedded
+snaps,4,218,Systems & embedded
+snowflake,3,367,"Backend, cloud & data"
+sns,3,277,"Backend, cloud & data"
+soa,3,570,"Backend, cloud & data"
+soap,1,1173,Web & .NET
+soc,4,293,Systems & embedded
+software architecture,4,2329,Systems & embedded
+software deployment,4,207,Systems & embedded
+software design patterns,1,210,Web & .NET
+software development methodologies,3,86,"Backend, cloud & data"
+software documentation,4,159,Systems & embedded
+software implementation,4,149,Systems & embedded
+software integration,4,414,Systems & embedded
+software maintenance,4,408,Systems & embedded
+software quality assurance,4,246,Systems & embedded
+software testing,4,1895,Systems & embedded
+software user interfaces,2,755,Patent / IP engineering
+software verification,4,62,Systems & embedded
+solid,1,266,Web & .NET
+solid principles,1,313,Web & .NET
+sonarqube,5,200,"Dev tools, Java & mobile"
+source control,1,375,Web & .NET
+source control management,1,144,Web & .NET
+spark,3,1765,"Backend, cloud & data"
+spi,4,622,Systems & embedded
+splunk,3,450,"Backend, cloud & data"
+spring,5,2612,"Dev tools, Java & mobile"
+spring boot,5,4471,"Dev tools, Java & mobile"
+sql,3,25783,"Backend, cloud & data"
+sql databases,1,194,Web & .NET
+sql server,1,5763,Web & .NET
+sqs,3,534,"Backend, cloud & data"
+ssis,1,187,Web & .NET
+sso,5,596,"Dev tools, Java & mobile"
+ssrs,1,209,Web & .NET
+statistical analysis,3,151,"Backend, cloud & data"
+statistics,3,142,"Backend, cloud & data"
+storage,4,806,Systems & embedded
+stored procedures,1,204,Web & .NET
+subversion,5,178,"Dev tools, Java & mobile"
+svn,4,517,Systems & embedded
+swagger,1,330,Web & .NET
+swift,5,504,"Dev tools, Java & mobile"
+sysml,4,80,Systems & embedded
+system architecture,3,347,"Backend, cloud & data"
+system design,3,612,"Backend, cloud & data"
+system integration,4,93,Systems & embedded
+system testing,1,280,Web & .NET
+systems engineering,4,145,Systems & embedded
+tableau,3,202,"Backend, cloud & data"
+tcp,4,115,Systems & embedded
+tcp/ip,4,1369,Systems & embedded
+teamcity,1,285,Web & .NET
+technical documentation,4,174,Systems & embedded
+technical writing,4,338,Systems & embedded
+telecommunications,2,722,Patent / IP engineering
+tensorflow,4,284,Systems & embedded
+terraform,3,3827,"Backend, cloud & data"
+test automation,5,723,"Dev tools, Java & mobile"
+test cases,1,81,Web & .NET
+test execution,5,60,"Dev tools, Java & mobile"
+test plans,1,224,Web & .NET
+test-driven development,1,4150,Web & .NET
+tfs,1,425,Web & .NET
+tftp,4,593,Systems & embedded
+time series,5,57,"Dev tools, Java & mobile"
+tomcat,5,301,"Dev tools, Java & mobile"
+troubleshooting,4,1505,Systems & embedded
+tsql,1,687,Web & .NET
+typeorm,1,255,Web & .NET
+typescript,1,15863,Web & .NET
+uart,4,254,Systems & embedded
+ubuntu,4,1737,Systems & embedded
+udp,4,159,Systems & embedded
+ui design,1,105,Web & .NET
+ui development,1,156,Web & .NET
+ui/ux design,1,837,Web & .NET
+uml,4,420,Systems & embedded
+unit testing,1,9048,Web & .NET
+unity,4,99,Systems & embedded
+unix,3,1373,"Backend, cloud & data"
+usb,4,148,Systems & embedded
+user experience,1,211,Web & .NET
+user experience design,1,144,Web & .NET
+user interface design,1,143,Web & .NET
+uspto,2,47,Patent / IP engineering
+ux,1,102,Web & .NET
+vb.net,1,195,Web & .NET
+verification,4,85,Systems & embedded
+version control,4,988,Systems & embedded
+version control systems,1,173,Web & .NET
+virtualization,4,1929,Systems & embedded
+visual studio,1,1398,Web & .NET
+vmware,3,217,"Backend, cloud & data"
+vue,1,2818,Web & .NET
+vxworks,4,146,Systems & embedded
+waterfall,1,220,Web & .NET
+wcf,1,206,Web & .NET
+web and cloud services,2,78,Patent / IP engineering
+web api,1,1110,Web & .NET
+web application development,3,143,"Backend, cloud & data"
+web applications,1,320,Web & .NET
+web components,1,403,Web & .NET
+web development,1,1704,Web & .NET
+web services,2,1313,Patent / IP engineering
+web technologies,1,149,Web & .NET
+webpack,1,567,Web & .NET
+websockets,1,187,Web & .NET
+wifi,2,404,Patent / IP engineering
+windows,4,2204,Systems & embedded
+wpf,1,449,Web & .NET
+xml,1,2288,Web & .NET
+yocto,4,993,Systems & embedded
