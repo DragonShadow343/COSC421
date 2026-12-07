@@ -44,6 +44,7 @@ numbers are the same on every run.
 | `R/04_figures.R` | Figures in `figures/` |
 | `results/` | All output tables (CSV) and the saved graphs (RDS) |
 | `WORKLOG.md` | What we did at each step and the problems we ran into |
+| `report/final_report.docx` | Final report (Springer LNCS format, Word) |
 
 ## Research questions
 
